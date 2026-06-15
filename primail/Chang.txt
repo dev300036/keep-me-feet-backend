@@ -1,0 +1,11 @@
+ I had to go to myaccount.google.com -> "Sign-in & security" -> "Apps with account access", and turn "Allow less secure apps" to "ON" (near the bottom of the page).
+
+ 
+ 
+ 
+ ***********************************************************************************
+
+
+********************************************************************************************
+
+https://myaccount.google.com/intro/security?pli=1#connectedapps
